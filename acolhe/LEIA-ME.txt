@@ -1,0 +1,22 @@
+JENIUS ACOLHE - MARCA v1.0 (novembro/2026)
+==========================================
+Conceito "Abrigo": teto e paredes (gradiente CS azul elétrico -> ciano) protegendo uma pessoa (amarelo).
+
+01_Logos          horizontal (2 linhas, principal) | horizontal-linha | vertical
+                  versões: claro (principal) | escuro | mono-preto | mono-branco
+02_Simbolo        símbolo isolado: cor | mono-preto | mono-branco
+03_Icones_App     ios-app-store_1024px (App Store) + ios_180/167/152/120
+                  android-maskable_512/192 (Google Play / ícone adaptativo)
+                  pwa_512/192 + favicon.ico/16/32/48 (web)
+                  jenius-acolhe-icone_branco/noite (SVG, PDF, EPS, PNG 1024)
+04_Fontes         Space Grotesk, IBM Plex Sans (licença SIL OFL)
+05_Guia           Guia de uso da marca (PDF, 4 páginas)
+
+FORMATOS: .svg/.png = digital | .pdf/.eps = gráfica (CMYK vetorial) | mono = bordado, serigrafia, vinil
+
+CORES
+  Azul elétrico  #3461F2  C78 M60 Y0 K0     PANTONE 2727 C
+  Ciano          #29D0F0  C60 M0 Y10 K0     PANTONE 311 C
+  Amarelo        #F5C000  C0 M25 Y100 K0    PANTONE 7548 C
+  Azul Jenius    #22348C  C100 M90 Y0 K5    PANTONE 7687 C
+Exigir prova de cor (azul elétrico e ciano fora do gamut CMYK).

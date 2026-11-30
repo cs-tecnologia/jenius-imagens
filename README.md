@@ -9,7 +9,13 @@ Cada arquivo fica acessível por uma URL fixa, sem login.
 ## Estrutura
 
 ```
-acolhe/logos/    logos do Jenius Acolhe
+acolhe/          marca Jenius Acolhe v1.0 (LEIA-ME.txt tem as cores)
+  logos/         horizontal | horizontal-linha | vertical (claro, escuro, mono-branco, mono-preto)
+  02_Simbolo/    símbolo isolado
+  03_Icones_App/ favicon, PWA, iOS, Android
+  04_Fontes/     Space Grotesk, IBM Plex Sans (SIL OFL)
+  05_Guia/       guia de uso da marca
+cs/              identidade visual da CS Tecnologia (logos, símbolo, selo, fontes, papelaria, manual)
 erp/logos/       logos do Jenius ERP
 comum/icones/    ícones e imagens usados por mais de um app
 ```

@@ -1,0 +1,33 @@
+CS TECNOLOGIA - IDENTIDADE VISUAL v2.0 "NÚCLEO" (novembro/2026)
+================================================================
+
+01_Logo_Horizontal   Assinatura principal
+02_Logo_Vertical     Espaços estreitos/quadrados
+03_Simbolo           Símbolo + /icones (ícone de app, favicon, avatar)
+04_Selo_Desde_1998   Selo institucional
+05_Fontes            Space Grotesk, IBM Plex Sans, IBM Plex Mono (licença SIL OFL - uso livre)
+06_Papelaria         Cartão de visita, papel timbrado, envelope (PDF CMYK, sangria 3 mm, marcas de corte),
+                     modelo de timbrado em Word e assinatura de e-mail em HTML
+07_Manual            Manual de Identidade Visual (PDF)
+
+VERSÕES
+  escuro       PRINCIPAL - sobre fundo noite/escuro
+  claro        sobre fundos claros
+  mono-preto   1 cor (carimbo, gravação, jornal)
+  mono-branco  bordado, serigrafia, vinil, fotos
+
+FORMATOS
+  .svg / .png  DIGITAL   - com gradiente e brilho do núcleo
+  .pdf / .eps  IMPRESSÃO - CMYK vetorial, gradiente sem brilho
+  mono         CHAPADO   - bordado, serigrafia, recorte, laser (o gradiente não se reproduz nesses processos)
+
+CORES PRINCIPAIS
+  Noite           #0A0E27  RGB 10 14 39     C95 M75 Y0 K90    PANTONE 5255 C
+  Azul elétrico   #3461F2  RGB 52 97 242    C78 M60 Y0 K0     PANTONE 2727 C
+  Ciano           #29D0F0  RGB 41 208 240   C60 M0 Y10 K0     PANTONE 311 C
+  Amarelo núcleo  #F5C000  RGB 245 192 0    C0 M25 Y100 K0    PANTONE 7548 C
+  Gradiente CS    azul elétrico -> ciano, 45°
+
+Pantone = referência mais próxima. Azul elétrico e ciano estão fora do gamut CMYK: exigir prova de cor.
+Papelaria: substituir "Nome Sobrenome", cargo e e-mail antes de imprimir.
+Nunca redesenhar o logotipo: usar sempre estes arquivos.
