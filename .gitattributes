@@ -1,0 +1,3 @@
+# Imagens e arquivos de design: nunca converter quebras de linha
+* -text
+*.md text eol=lf
