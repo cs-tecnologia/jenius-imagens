@@ -1,0 +1,23 @@
+JENIUS ERP - MARCA v2.0 (novembro/2026)
+=======================================
+Conceito "Árvore modular": a árvore do Jenius em traço (gradiente CS azul elétrico -> ciano),
+com folhas que viraram módulos/pixels. A folha amarela no topo é o núcleo. Slogan: Simplificando para Crescer.
+
+01_Logos          horizontal (com slogan, principal) | horizontal-sem-slogan | vertical
+                  versões: claro (principal) | escuro | mono-preto | mono-branco
+02_Simbolo        símbolo isolado: cor | mono-preto | mono-branco
+03_Icones_App     ios-app-store_1024px + ios_180/167/152/120
+                  android-maskable_512/192 | pwa_512/192 | favicon.ico/16/32/48
+                  jenius-icone_branco/noite (SVG, PDF, EPS, PNG 1024)
+04_Fontes         Space Grotesk, IBM Plex Sans (licença SIL OFL)
+05_Guia           Guia de uso da marca (PDF, 4 páginas)
+
+FORMATOS: .svg/.png = digital | .pdf/.eps = gráfica (CMYK vetorial) | mono = bordado, serigrafia, vinil
+
+CORES
+  Azul Jenius    #22348C  C100 M90 Y0 K5    PANTONE 7687 C
+  Azul elétrico  #3461F2  C78 M60 Y0 K0     PANTONE 2727 C
+  Ciano          #29D0F0  C60 M0 Y10 K0     PANTONE 311 C
+  Amarelo        #F5C000  C0 M25 Y100 K0    PANTONE 7548 C
+Exigir prova de cor (azul elétrico e ciano fora do gamut CMYK).
+O logo anterior (árvore com pessoa) não deve ser usado em peças novas.

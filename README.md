@@ -16,7 +16,12 @@ acolhe/          marca Jenius Acolhe v1.0 (LEIA-ME.txt tem as cores)
   04_Fontes/     Space Grotesk, IBM Plex Sans (SIL OFL)
   05_Guia/       guia de uso da marca
 cs/              identidade visual da CS Tecnologia (logos, símbolo, selo, fontes, papelaria, manual)
-erp/logos/       logos do Jenius ERP
+erp/             marca Jenius ERP v2.0 "Árvore modular" (LEIA-ME.txt tem as cores)
+  logos/         horizontal (com slogan) | horizontal-sem-slogan | vertical (claro, escuro, mono-branco, mono-preto)
+  02_Simbolo/    símbolo isolado
+  03_Icones_App/ favicon, PWA, iOS, Android
+  04_Fontes/     Space Grotesk, IBM Plex Sans (SIL OFL)
+  05_Guia/       guia de uso da marca
 comum/icones/    ícones e imagens usados por mais de um app
 ```
 
